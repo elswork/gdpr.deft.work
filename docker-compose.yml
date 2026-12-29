@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   gdpr_backend:
     build: ./backend
